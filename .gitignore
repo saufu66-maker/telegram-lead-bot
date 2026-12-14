@@ -1,0 +1,27 @@
+# секреты
+.env
+BOT_TOKEN*
+
+# база данных
+*.db
+*.db-journal
+*.sqlite3
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.libs/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# редакторы
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
